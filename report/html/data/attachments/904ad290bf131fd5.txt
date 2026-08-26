@@ -1,0 +1,10 @@
+INFO     pytest_result_log:plugin.py:122 ----Start: test/test_address.py::Test_Address::test_address_001[excel_data1]----
+INFO     root:test_address.py:19 当前运行用例标题为：接口地址填写错误，状态码404,预期结果为接口返回404，不会执行删除，数据库优惠券数据不变
+INFO     root:test_address.py:22 当前运行用例请求方法为：POST
+INFO     root:test_address.py:27 当前状态的预期响应状态码为：nan
+INFO     root:test_address.py:29 当前运行用例请求参数为：404
+INFO     root:test_address.py:31 当前状态的预期响应结果为：No message available
+INFO     root:test_address.py:44 当前运行用例请求头为：{'Content-Type': 'application/json', 'Authori-zation': 'c204c3e94ef54eb0bb5cef1379fb85e5'}
+INFO     root:test_address.py:50 当前运行用例请求参数为：{"id":123}
+INFO     root:test_address.py:55 当前运行用例响应内容为：{'timestamp': '2026-08-23 17:59:44', 'status': 404, 'error': 'Not Found', 'message': 'No message available', 'path': '/api/admin/coupon/delete'}
+INFO     pytest_result_log:plugin.py:128 -----End: test/test_address.py::Test_Address::test_address_001[excel_data1]-----

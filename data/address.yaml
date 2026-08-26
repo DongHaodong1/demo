@@ -1,0 +1,24 @@
+- case_method: "DELETE"
+  case_uri: "/api/admin/marketing/coupon/{coupon_id}"
+  case_header: '{"Content-Type":"application/json"}'
+  case_payload: ""
+  case_address: ""
+  case_code: 200
+  case_result: "删除成功"
+
+- case_method: "DELETE"
+  case_uri: "/api/admin/marketing/coupon/99999"
+  case_header: '{"Content-Type":"application/json"}'
+  case_payload: ""
+  case_address: ""
+  case_code: 200
+  case_result: "找不到优惠券"
+
+- case_method: "POST"
+  case_uri: "/api/admin/marketing/coupon/{coupon_id}"
+  case_header: '{"Content-Type":"application/json"}'
+  case_payload: ""
+  case_address: ""
+  case_code: 405
+  case_result: "No message available"
+

@@ -1,0 +1,10 @@
+INFO     pytest_result_log:plugin.py:122 ----Start: test/test_address.py::Test_Address::test_address_001[excel_data3]----
+INFO     root:test_address.py:19 当前运行用例标题为：请求头部传错，例：application/x-www-form-urlencoded，状态码400,预期结果为接口返回400，身份校验失败，不执行删除，数据库数据不变
+INFO     root:test_address.py:22 当前运行用例请求方法为：POST
+INFO     root:test_address.py:27 当前状态的预期响应状态码为：nan
+INFO     root:test_address.py:29 当前运行用例请求参数为：404
+INFO     root:test_address.py:31 当前状态的预期响应结果为：404 == 400
+INFO     root:test_address.py:44 当前运行用例请求头为：{'Content-Type': 'application/x-www-form-urlencoded', 'Authori-zation': '2b7ec9f2e31f4be1b4d006b8af394d10'}
+INFO     root:test_address.py:50 当前运行用例请求参数为：{"id":123}
+INFO     root:test_address.py:55 当前运行用例响应内容为：{'timestamp': '2026-08-23 17:59:45', 'status': 404, 'error': 'Not Found', 'message': 'No message available', 'path': '/api/admin/marketing/coupon/delete'}
+INFO     pytest_result_log:plugin.py:128 -----End: test/test_address.py::Test_Address::test_address_001[excel_data3]-----
