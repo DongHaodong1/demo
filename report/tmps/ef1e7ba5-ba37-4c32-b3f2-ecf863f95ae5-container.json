@@ -1,1 +1,0 @@
-{"uuid": "5dfb95ce-7284-4b97-b8c0-94d2a5db29d5", "befores": [{"name": "excel_data", "status": "passed", "start": 1787745467383, "stop": 1787745467383}], "afters": [{"name": "excel_data::<lambda>", "start": 1787745488889}], "start": 1787745467383, "stop": 1787745488889}

@@ -1,8 +1,0 @@
-INFO     2026-08-26 19:56:41 [pytest_result_log:122] : ----Start: test/test_address.py::Test_Address::test_address_001[excel_data0]----
-INFO     2026-08-26 19:57:03 [pytest_result_log:128] : -----End: test/test_address.py::Test_Address::test_address_001[excel_data0]-----
-INFO     2026-08-26 19:57:04 [pytest_result_log:122] : ----Start: test/test_address.py::Test_Address::test_address_001[excel_data0]----
-INFO     2026-08-26 19:57:25 [pytest_result_log:128] : -----End: test/test_address.py::Test_Address::test_address_001[excel_data0]-----
-INFO     2026-08-26 19:57:26 [pytest_result_log:122] : ----Start: test/test_address.py::Test_Address::test_address_001[excel_data0]----
-INFO     2026-08-26 19:57:47 [pytest_result_log:128] : -----End: test/test_address.py::Test_Address::test_address_001[excel_data0]-----
-ERROR    2026-08-26 19:57:47 [pytest_result_log:190] : test status is ERROR (test/test_address.py::Test_Address::test_address_001[excel_data0]): Please review verbose content
-INFO     2026-08-26 19:57:47 [pytest_result_log:122] : ----Start: test/test_address.py::Test_Address::test_address_001[excel_data1]----
